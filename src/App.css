@@ -1,38 +1,41 @@
-.App {
+nav a{
+color: #0f1fd3;
+}
+.Profile{
+width: 500;
+margin: 50px auto;
+background: white;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 0 15px rgb((0),0,.15);
+}
+.profile-titel{
+color: #220c72;
+}
+.skills-titel{
+color: #32257c;
+text-align: center;
+font-size: 50px;
+}
+p {
+  color: #32257c;
+  font-size: 30px;
+}
+.skills-list{
+  padding-left:0 ;
+  list-style-position: inside;
+  margin-top: 25px;
+ list-style-type: square;
+
+}
+li {
+  color: #666a9e;
+  margin-bottom: 10px;
   text-align: center;
+  font-size: 30px;
+}
+body {
+  background-color: rgb(203, 204, 209);
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
